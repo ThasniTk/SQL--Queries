@@ -1130,5 +1130,3 @@ end $$
 delimiter ;
 
 call employees_by_dept("Sales");
-
--- create a github repo - what is a github ...why do we use github?? how we cna push our code to github?
